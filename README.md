@@ -40,7 +40,7 @@ Kevin is an AI-powered call assistant built with Flutter. It leverages Google's 
 
 ```bash
 # 1. Clone the repository
-git clone <repo-url>
+https://github.com/Prakashsuth1216/kevin.git
 cd kevin_app
 
 # 2. Install dependencies
